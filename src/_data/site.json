@@ -12,7 +12,7 @@
     "service_email": "realservice@ciramail.com",
     "hours": "Mon–Fri, 7:30 AM – 7:00 PM CT"
   },
-  "card_fee": "$14.95",
+  "card_fee": "2.95%",
   "assessment_notice": {
     "eyebrow": "2026 Assessments",
     "heading": "No increase for 2026",

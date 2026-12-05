@@ -333,3 +333,9 @@ code.pass { font-family: ui-monospace, Consolas, monospace; background: var(--wh
 .faq-list details.faq + details.faq { margin-top: 10px; }
 details.faq summary { font-family: var(--serif); font-size: 1.12rem; color: var(--prairie-900); }
 details.faq .prose p, details.faq .prose li { font-size: 1rem; color: var(--ink); }
+
+/* Rules page (/rules.html) */
+.rule-list { padding-left: 1.4em; margin: 0 0 2em; }
+.rule-list > li { padding: 8px 0; border-bottom: 1px dotted var(--line); }
+.rule-list > li > div { margin-top: 2px; }
+.rule-list ul { margin: 4px 0 0; padding-left: 1.2em; color: var(--ink-soft); }

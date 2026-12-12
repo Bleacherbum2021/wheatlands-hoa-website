@@ -22,7 +22,7 @@ async function api(path, token) {
   return res.json();
 }
 
-export async function countOnline({ token, siteId, homes }) {
+async function countOnline({ token, siteId, homes }) {
   const forms = await api(`/sites/${siteId}/forms`, token);
   const form = forms.find((f) => f.name === "email-consent");
   if (!form) return 0;

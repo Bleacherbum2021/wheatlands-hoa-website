@@ -28,6 +28,7 @@
     "count": 0,
     "updated": "2026-11-06",
     "total": 991,
-    "goal": 744
+    "goal": 744,
+    "home_notice": true
   }
 }

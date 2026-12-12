@@ -3,10 +3,7 @@ layout: base.njk
 title: Get HOA notices by email – The Wheatlands HOA
 description: Changing the Declaration takes 75% of all homes. Sign up to get HOA notices and ballots by email and vote online.
 permalink: /email-consent.html
-noindex: true
-eleventyExcludeFromCollections: true
 ---
-{#- Live at its URL but not linked anywhere until the Board and attorney approve it. To launch: remove noindex and eleventyExcludeFromCollections, and add links (home notice, footer, Documents page). -#}
 {%- set ec = site.email_consent -%}
 <section class="page-head"><div class="container"><h1>Your vote counts. Get it by email.</h1><p>Sign up to get HOA notices and ballots by email, and to vote online. It takes about two minutes.</p>
 <div class="vote-progress" data-count="{{ ec.count }}" data-total="{{ ec.total }}" data-goal="{{ ec.goal }}">

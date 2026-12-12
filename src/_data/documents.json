@@ -1,6 +1,13 @@
 {
   "forms": [
     {
+      "title": "Email Notices & Online Voting Consent",
+      "description": "Get HOA notices and ballots by email and vote online. [Sign up online](/email-consent.html) in about two minutes, or print the form and mail it to RealManage. One signature per home. Paper notices continue if you don't sign up.",
+      "file": "/uploads/docs/wheatlands-email-consent-form.pdf",
+      "file_label": "Email Consent Form",
+      "file_note": "PDF"
+    },
+    {
       "title": "Architectural Change Request",
       "description": "Required before adding any detached structure, temporary or permanent, such as a storage shed, greenhouse, play set, fountain, trailer or detached garage (Declaration Section 8.08(b)), and before installing solar panels (Solar Declaration Amendment). Changes to the home itself, like windows, doors, siding or an attached addition, don't need HOA approval. Above-ground pools are not allowed (Section 8.08(a)).",
       "file": "/uploads/docs/wheatlands-architectural-change-form.pdf",

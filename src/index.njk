@@ -26,6 +26,14 @@ identityWidget: true
 </section>
 {%- endif %}{% endfor %}
 
+{%- set ec = site.email_consent %}{% if ec.home_notice %}
+<section class="notice">
+  <div class="container">
+    <a href="/email-consent.html"><span class="label">Sign up</span><b>Get HOA notices and ballots by email</b><span class="text">Changing the Declaration takes 75% of all homes. Sign up to vote online. {{ ec.count }} of {{ ec.total }} homes so far.</span><span class="go">Sign up &rarr;</span></a>
+  </div>
+</section>
+{%- endif %}
+
 <section class="quick">
   <div class="container">
     <div class="grid cols-4">

@@ -308,3 +308,4 @@ collections:
               - { name: updated, label: "Last updated", widget: datetime, format: "YYYY-MM-DD", date_format: "MMMM D, YYYY", time_format: false, picker_utc: true }
               - { name: total, label: "Total homes", widget: number, value_type: int }
               - { name: goal, label: "Goal (75% of homes)", widget: number, value_type: int }
+              - { name: home_notice, label: "Show sign-up banner on home page", widget: boolean, default: true, required: false }

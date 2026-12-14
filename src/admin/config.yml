@@ -216,6 +216,57 @@ collections:
               - { name: question, label: "Question", widget: string }
               - { name: answer, label: "Answer", widget: markdown, buttons: [bold, italic, link, bulleted-list, numbered-list], editor_components: [] }
 
+  - name: rules
+    label: "Rules page"
+    description: "The What the HOA Enforces page (/rules.html)."
+    editor: { preview: false }
+    files:
+      - name: rules
+        label: "What the HOA Enforces"
+        file: src/_data/rules.json
+        fields:
+          - { name: intro, label: "Intro text", widget: markdown, buttons: [bold, link], editor_components: [], modes: [rich_text] }
+          - { name: updated, label: "Last updated", widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false }
+          - { name: file, label: "Printable PDF", widget: file, required: false, choose_url: false }
+          - name: city
+            label: "What the City enforces"
+            widget: object
+            fields:
+              - { name: intro, label: "Intro text", widget: markdown, buttons: [bold, link], editor_components: [], modes: [rich_text] }
+              - name: items
+                label: "Items"
+                label_singular: "Item"
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: title, label: "Rule", widget: string }
+                  - { name: section, label: "Declaration section", widget: string, required: false, hint: "e.g. 8.06 or 8.08(b)" }
+                  - { name: text, label: "Explanation", widget: markdown, required: false, buttons: [bold, link], editor_components: [], modes: [rich_text] }
+                  - { name: notes, label: "Sub-points", widget: list, required: false, field: { name: note, label: "Sub-point", widget: string } }
+          - name: active
+            label: "What the HOA actively enforces"
+            label_singular: "Rule"
+            widget: list
+            summary: "{{fields.title}}"
+            hint: "Numbered in this order."
+            fields:
+              - { name: title, label: "Rule", widget: string }
+              - { name: section, label: "Declaration section", widget: string, required: false, hint: "e.g. 8.06 or 8.08(b)" }
+              - { name: text, label: "Explanation", widget: markdown, required: false, buttons: [bold, link], editor_components: [], modes: [rich_text] }
+              - { name: notes, label: "Sub-points", widget: list, required: false, field: { name: note, label: "Sub-point", widget: string } }
+          - name: complaint
+            label: "What the HOA enforces upon complaint"
+            label_singular: "Rule"
+            widget: list
+            summary: "{{fields.title}}"
+            hint: "Numbered in this order."
+            fields:
+              - { name: title, label: "Rule", widget: string }
+              - { name: section, label: "Declaration section", widget: string, required: false, hint: "e.g. 8.06 or 8.08(b)" }
+              - { name: text, label: "Explanation", widget: markdown, required: false, buttons: [bold, link], editor_components: [], modes: [rich_text] }
+              - { name: notes, label: "Sub-points", widget: list, required: false, field: { name: note, label: "Sub-point", widget: string } }
+          - { name: terms, label: "Reasonable / unreasonable / unsightly note", widget: markdown, buttons: [bold, link], editor_components: [], modes: [rich_text] }
+
   # ---------------------------------------------------------- PEOPLE & SETTINGS
   - name: people
     label: "Board & Contacts"

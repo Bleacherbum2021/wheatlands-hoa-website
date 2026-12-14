@@ -1,0 +1,49 @@
+---
+layout: base.njk
+title: What the HOA Enforces – The Wheatlands HOA
+description: A plain-English list of the Wheatlands HOA rules the Board enforces, which ones it enforces on complaint, and what the City of Aurora handles instead.
+permalink: /rules.html
+---
+{%- from "macros.njk" import pageHead, docItem -%}
+{%- macro ruleList(items) -%}
+<ol class="rule-list">
+  {%- for r in items %}
+  <li><b>{{ r.title }}</b>{% if r.section %} <span class="muted small">({{ r.section }})</span>{% endif %}
+    {%- if r.text %}<div class="prose-inline">{{ r.text | md | safe }}</div>{% endif %}
+    {%- if r.notes and r.notes.length %}<ul>{% for n in r.notes %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}
+  </li>
+  {%- endfor %}
+</ol>
+{%- endmacro -%}
+{{ pageHead("What the HOA Enforces", "Which rules the HOA enforces, which it handles on complaint, and what goes to the City of Aurora.") }}
+<section class="section">
+  <div class="container" style="max-width:820px">
+    <div class="callout"><div class="prose">{{ rules.intro | md | safe }}</div></div>
+    {% if rules.file %}<ul class="doc-list" style="margin-bottom:32px">{{ docItem(rules.file, "Printable version (PDF)", "Updated " + (rules.updated | isoDate | niceDate) if rules.updated else "") }}</ul>{% endif %}
+
+    <div class="anchor" id="city">
+      <h2>What the City enforces</h2>
+      <div class="prose">{{ rules.city.intro | md | safe }}</div>
+      {{ ruleList(rules.city.items) }}
+    </div>
+
+    <div class="anchor" id="active">
+      <h2>What the HOA actively enforces</h2>
+      <p class="muted">Simplified list. Section numbers refer to the Declaration.</p>
+      {{ ruleList(rules.active) }}
+    </div>
+
+    <div class="anchor" id="on-complaint">
+      <h2>What the HOA enforces upon complaint</h2>
+      <p class="muted">Simplified list. Section numbers refer to the Declaration.</p>
+      {{ ruleList(rules.complaint) }}
+    </div>
+
+    <div class="card anchor" id="terms">
+      <h3>* “Reasonable,” “unreasonable” and “unsightly”</h3>
+      <div class="prose">{{ rules.terms | md | safe }}</div>
+    </div>
+
+    <p class="small muted" style="margin-top:24px">Fines and the hearing process are set out in the <a href="/documents.html#resolutions">Rules and Regulations resolution</a>. More answers on the <a href="/faq.html">FAQ</a> page.</p>
+  </div>
+</section>

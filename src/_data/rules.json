@@ -1,0 +1,166 @@
+{
+  "intro": "An informal, easier-to-read list of which rules the Wheatlands HOA enforces and which ones the City of Aurora handles. The [Declaration](/documents.html#governing) and its amendments are the source of truth and always take precedence over this page.",
+  "updated": "2026-11-20",
+  "file": "/uploads/docs/2026-11-20_what_the_hoa_enforces.pdf",
+  "city": {
+    "intro": "For these items, contact the City of Aurora: dial **311**, or call the city's Division of Property Standards directly at **630-256-3770**.",
+    "items": [
+      {
+        "title": "Fencing that needs repair and any other exterior maintenance issues",
+        "section": "",
+        "text": "",
+        "notes": []
+      },
+      {
+        "title": "Weeds, grass and other landscaping complaints",
+        "section": "",
+        "text": "",
+        "notes": []
+      },
+      {
+        "title": "Holiday lights",
+        "section": "",
+        "text": "",
+        "notes": []
+      },
+      {
+        "title": "Street parking",
+        "section": "",
+        "text": "",
+        "notes": []
+      }
+    ]
+  },
+  "active": [
+    {
+      "title": "No business",
+      "section": "8.01",
+      "text": "Each home is primarily a residence. You can't run a business out of your house.",
+      "notes": [
+        "Exception: remote working or working alone from a home office."
+      ]
+    },
+    {
+      "title": "No signs",
+      "section": "8.02",
+      "text": "You can't put up signs.",
+      "notes": []
+    },
+    {
+      "title": "No storage in common areas",
+      "section": "8.03",
+      "text": "You can't use common areas for storage. Anything left in common areas will be removed.",
+      "notes": []
+    },
+    {
+      "title": "Common household pets only",
+      "section": "8.04",
+      "text": "No exotic pets or wildlife.",
+      "notes": []
+    },
+    {
+      "title": "Solar systems",
+      "section": "8.09, Solar Declaration Amendment",
+      "text": "",
+      "notes": [
+        "Solar plumbing and electrical lines should be concealed if possible.",
+        "Rooftop-only systems."
+      ]
+    },
+    {
+      "title": "Rain water collection barrels must be concealed",
+      "section": "8.09, Solar Declaration Amendment",
+      "text": "Keep them inside a fence or behind your house so they can't be seen from the sidewalks.",
+      "notes": []
+    },
+    {
+      "title": "Composters must be concealed",
+      "section": "8.09, Solar Declaration Amendment",
+      "text": "Keep them inside a fence or behind your house so they can't be seen from the sidewalks.",
+      "notes": []
+    },
+    {
+      "title": "No wind energy collection systems",
+      "section": "8.09, Solar Declaration Amendment",
+      "text": "",
+      "notes": []
+    },
+    {
+      "title": "No trash, rubbish, debris or unsightly materials*",
+      "section": "8.06",
+      "text": "Don't store your trash where your neighbors can see it, or where it can be seen from a sidewalk in front of or behind your home.",
+      "notes": [
+        "Also covered by city ordinance."
+      ]
+    },
+    {
+      "title": "Trash cans need to be stored in your garage",
+      "section": "8.06",
+      "text": "Or keep them inside a fence or behind your house so they can't be seen from the sidewalks.",
+      "notes": [
+        "Also covered by city ordinance."
+      ]
+    },
+    {
+      "title": "No permanent above-ground pools",
+      "section": "8.08(a)",
+      "text": "Temporary pools need to come down by October 1.",
+      "notes": []
+    },
+    {
+      "title": "No sheds",
+      "section": "8.08(b)",
+      "text": "The Board has historically actively enforced the removal of sheds.",
+      "notes": []
+    },
+    {
+      "title": "Cedar shadow box or black flat-topped metal bar fencing only",
+      "section": "8.08(c)",
+      "text": "Fence change requests must be submitted to the HOA for approval.",
+      "notes": []
+    }
+  ],
+  "complaint": [
+    {
+      "title": "Don't harm others or prevent them from enjoying their home",
+      "section": "8.01, 8.05",
+      "text": "You can't do something that endangers the health or disturbs the reasonable* enjoyment of any other resident.",
+      "notes": []
+    },
+    {
+      "title": "No pets creating unreasonable* disturbances",
+      "section": "8.04",
+      "text": "",
+      "notes": []
+    },
+    {
+      "title": "No swimming, fishing, boating, ice skating or personal flotation devices in or on the ponds",
+      "section": "8.05",
+      "text": "",
+      "notes": [
+        "Applies to Keating Pond, Gardner Circle Pond, the northwest pond at Barrington and Haeffenrichter, and the southern pond south of Units 5 and HR2. Other ponds are not managed by the Wheatlands HOA."
+      ]
+    },
+    {
+      "title": "Don't hang laundry outside",
+      "section": "8.06",
+      "text": "",
+      "notes": []
+    },
+    {
+      "title": "No boats, trailers, RVs or large trucks parked overnight",
+      "section": "8.07",
+      "text": "These need to be in a garage. The HOA does not control street parking, but the City of Aurora has ordinances on it.",
+      "notes": []
+    },
+    {
+      "title": "Outbuildings, greenhouses, fountains, playsets and \"other structures\" require Board approval",
+      "section": "8.08(b)",
+      "text": "These items all require HOA Board approval.",
+      "notes": [
+        "The HOA has historically not enforced this requirement for common playsets."
+      ]
+    }
+  ],
+  "terms": "The terms \"reasonable,\" \"unreasonable\" and \"unsightly\" are often a matter of the Board's interpretation and should always be put to a vote of the Board. The Board must be consistent in these interpretations, though they can change as the make-up of the Board changes."
+}

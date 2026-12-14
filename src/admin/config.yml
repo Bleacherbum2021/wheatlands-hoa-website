@@ -131,7 +131,7 @@ collections:
                 options:
                   - { label: "In progress", value: in-progress }
                   - { label: "Done", value: done }
-              - { name: updated, label: "Last updated", widget: datetime, format: "YYYY-MM-DD", date_format: "MMMM D, YYYY", time_format: false, picker_utc: true, required: false, hint: "Change this whenever you edit this update. Shown next to the update on the site." }
+              - { name: updated, label: "Backup count last updated", widget: datetime, format: "YYYY-MM-DD", date_format: "MMMM D, YYYY", time_format: false, picker_utc: true, required: false, hint: "Change this whenever you edit this update. Shown next to the update on the site." }
               - { name: body, label: "Update", widget: markdown, buttons: [bold, link], editor_components: [], modes: [rich_text] }
 
   # ----------------------------------------------------------------- DOCUMENTS
@@ -301,10 +301,11 @@ collections:
               - { name: townhomes, label: "Townhomes", widget: string }
           - name: email_consent
             label: "Email sign-up progress bar"
-            hint: "Shown at the top of /email-consent.html. Count one sign-up per home, online and paper."
+            hint: "Shown at the top of /email-consent.html and on the home page. Online sign-ups are counted automatically each time the site publishes; enter paper forms below."
             widget: object
             fields:
-              - { name: count, label: "Homes signed up", widget: number, value_type: int, min: 0 }
+              - { name: paper_count, label: "Paper forms received", hint: "Homes that signed up on paper and not online. Added to the automatic online count.", widget: number, value_type: int, min: 0, required: false }
+              - { name: count, label: "Backup count", hint: "Used only if the automatic count can't run. Count one sign-up per home, online and paper.", widget: number, value_type: int, min: 0 }
               - { name: updated, label: "Last updated", widget: datetime, format: "YYYY-MM-DD", date_format: "MMMM D, YYYY", time_format: false, picker_utc: true }
               - { name: total, label: "Total homes", widget: number, value_type: int }
               - { name: goal, label: "Goal (75% of homes)", widget: number, value_type: int }

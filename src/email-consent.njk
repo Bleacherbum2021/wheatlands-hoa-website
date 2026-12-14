@@ -4,7 +4,7 @@ title: Get HOA notices by email – The Wheatlands HOA
 description: Changing the Declaration takes 75% of all homes. Sign up to get HOA notices and ballots by email and vote online.
 permalink: /email-consent.html
 ---
-{%- set ec = site.email_consent -%}
+{%- set ec = consent -%}
 <section class="page-head"><div class="container"><h1>Your vote counts. Get it by email.</h1><p>Sign up to get HOA notices and ballots by email, and to vote online. It takes about two minutes.</p>
 <div class="vote-progress" data-count="{{ ec.count }}" data-total="{{ ec.total }}" data-goal="{{ ec.goal }}">
   <div class="vp-head"><b><span class="vp-count">{{ ec.count }}</span> of {{ ec.total }} homes signed up</b><span>Goal: {{ ec.goal }} homes (75%)</span></div>
@@ -68,6 +68,7 @@ permalink: /email-consent.html
         </div>
         <p class="small muted mb-0">By signing, you agree to the full consent terms above.</p>
         <div><button class="btn dark" type="submit">Sign up</button></div>
+        <p class="callout" id="ec-msg" role="alert" hidden></p>
       </form>
       <p class="small muted" style="margin-top:28px"><b>Prefer mail?</b> You don't need to do anything. Paper notices continue at no cost to you. To sign up on paper, <a href="/uploads/docs/wheatlands-email-consent-form.pdf" target="_blank" rel="noopener">download the form</a> and mail it to The Wheatlands HOA, c/o RealManage, P.O. Box 803555, Dallas, TX 75380, or email a scan to <a href="mailto:wheatlan@ciramail.com">wheatlan@ciramail.com</a>. Questions? <a href="mailto:Wheatlandshoa@gmail.com">Wheatlandshoa@gmail.com</a> or <a href="tel:+16304745700">630-474-5700</a>.</p>
     </div>
@@ -101,5 +102,37 @@ permalink: /email-consent.html
   var a = document.getElementById('ec-email'), b = document.getElementById('ec-email2');
   function check() { b.setCustomValidity(b.value && a.value.trim().toLowerCase() !== b.value.trim().toLowerCase() ? 'The two email addresses don\'t match.' : ''); }
   if (a && b) { a.addEventListener('input', check); b.addEventListener('input', check); }
+  // One sign-up per home: reserve the address first, then submit the form.
+  var f = document.querySelector('form[name="email-consent"]'), msg = document.getElementById('ec-msg');
+  if (f && window.fetch) {
+    var busy = false, btn = f.querySelector('button[type="submit"]');
+    var post = function (url, data) {
+      return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() });
+    };
+    var say = function (t) { msg.textContent = t; msg.hidden = !t; if (t) msg.scrollIntoView({ block: 'center' }); };
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy || !f.checkValidity()) return;
+      busy = true; btn.disabled = true; say('');
+      var done = function () { busy = false; btn.disabled = false; };
+      var home = addr.value, token = null;
+      post('/api/email-consent/claim', { address: home })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, body: j }; }); })
+        .then(function (res) {
+          if (res.status === 409 || res.status === 400) { say(res.body.error); done(); return; }
+          if (res.status === 200) token = res.body.token;
+          // If the check itself is down, still take the sign-up; the Board counts one per home.
+          return post('/', new FormData(f)).then(function (r) {
+            if (!r.ok) throw new Error('form');
+            location.href = f.getAttribute('action');
+          });
+        })
+        .catch(function () {
+          if (token) post('/api/email-consent/release', { address: home, token: token });
+          say('Something went wrong and your sign-up was not sent. Please try again, or email Wheatlandshoa@gmail.com.');
+          done();
+        });
+    });
+  }
 })();
 </script>

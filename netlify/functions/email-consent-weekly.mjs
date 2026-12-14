@@ -17,11 +17,9 @@
 // Functions > email-consent-weekly > Run now.
 // The spreadsheet holds owners' contact details: it goes by email only and is
 // never saved to the site or the repository.
-import { createRequire } from "node:module";
 import ExcelJS from "exceljs";
+import addresses from "../../src/_data/hoa_addresses.json" with { type: "json" };
 
-const require = createRequire(import.meta.url);
-const addresses = require("../../src/_data/hoa_addresses.json");
 
 const SITE_ID = "21ac6918-e487-4485-ba18-defaca57b937";
 const API = "https://api.netlify.com/api/v1";

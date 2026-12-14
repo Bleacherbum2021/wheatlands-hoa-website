@@ -11,12 +11,10 @@
 // Deploy previews use a separate store so test sign-ups never lock real homes.
 // To let a home sign up again (e.g. a new email), delete its key under
 // Data & Storage > Blobs > email-consent-homes in the Netlify UI.
-import { createRequire } from "node:module";
 import { randomUUID } from "node:crypto";
 import { getStore } from "@netlify/blobs";
+import addresses from "../../src/_data/hoa_addresses.json" with { type: "json" };
 
-const require = createRequire(import.meta.url);
-const addresses = require("../../src/_data/hoa_addresses.json");
 
 const norm = (s) => String(s || "").split(",")[0].replace(/\s+/g, " ").trim().toLowerCase();
 const homes = new Map(addresses.map((a) => [norm(a), a]));

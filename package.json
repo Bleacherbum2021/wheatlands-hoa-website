@@ -12,6 +12,7 @@
   },
   "type": "module",
   "dependencies": {
-    "@netlify/blobs": "11.1.13"
+    "@netlify/blobs": "11.1.13",
+    "exceljs": "4.4.0"
   }
 }

@@ -1,73 +1,100 @@
 {
-  "year": 2026,
+  "year": 2027,
   "time": "7:00 PM",
   "note": "Meetings are held virtually. Links are posted here and on neighborhood signs.",
   "meetings": [
     {
-      "date": "2026-04-22",
-      "title": "Spring Meeting",
+      "date": "2027-01-20",
+      "title": "January Meeting",
       "type": "open",
-      "note": "",
+      "note": "Hosted by the HOA on Zoom",
       "join_url": "",
       "join_label": "",
       "dial_in": ""
     },
     {
-      "date": "2026-05-20",
-      "title": "Work Session",
-      "type": "work",
-      "note": "",
-      "join_url": "",
-      "join_label": "",
-      "dial_in": ""
-    },
-    {
-      "date": "2026-06-17",
-      "title": "Work Session",
-      "type": "work",
-      "note": "In person",
-      "join_url": "",
-      "join_label": "",
-      "dial_in": ""
-    },
-    {
-      "date": "2026-07-22",
-      "title": "Work Session",
-      "type": "work",
-      "note": "",
-      "join_url": "",
-      "join_label": "",
-      "dial_in": ""
-    },
-    {
-      "date": "2026-08-19",
-      "title": "Open Meeting",
+      "date": "2027-02-24",
+      "title": "Annual Meeting",
       "type": "open",
-      "note": "Determine 2027 budget",
+      "note": "Hosted by RealManage on Zoom",
       "join_url": "",
       "join_label": "",
       "dial_in": ""
     },
     {
-      "date": "2026-09-16",
-      "title": "Fall Meeting",
+      "date": "2027-03-24",
+      "title": "March Meeting",
       "type": "open",
-      "note": "Proposed 2027 budget presented to homeowners",
+      "note": "Hosted by the HOA on Zoom",
       "join_url": "",
       "join_label": "",
       "dial_in": ""
     },
     {
-      "date": "2026-10-21",
-      "title": "Open Meeting",
+      "date": "2027-04-21",
+      "title": "April Meeting",
       "type": "open",
-      "note": "Held on Zoom",
-      "join_url": "https://us06web.zoom.us/j/82774564313?pwd=WFw0fYz3iMSYnlQBNYnZy0NBKDgU1b.1",
-      "join_label": "Join on Zoom",
-      "dial_in": "Meeting ID 827 7456 4313 · Passcode 527500 · Dial in: +1 312 626 6799"
+      "note": "Hosted by RealManage on Zoom",
+      "join_url": "",
+      "join_label": "",
+      "dial_in": ""
     },
     {
-      "date": "2026-11-18",
+      "date": "2027-05-19",
+      "title": "May Meeting",
+      "type": "open",
+      "note": "Hosted by the HOA on Zoom",
+      "join_url": "",
+      "join_label": "",
+      "dial_in": ""
+    },
+    {
+      "date": "2027-06-16",
+      "title": "June Meeting",
+      "type": "open",
+      "note": "Hosted by the HOA on Zoom",
+      "join_url": "",
+      "join_label": "",
+      "dial_in": ""
+    },
+    {
+      "date": "2027-07-21",
+      "title": "July Meeting",
+      "type": "open",
+      "note": "Hosted by the HOA on Zoom",
+      "join_url": "",
+      "join_label": "",
+      "dial_in": ""
+    },
+    {
+      "date": "2027-08-18",
+      "title": "August Meeting",
+      "type": "open",
+      "note": "Hosted by the HOA on Zoom",
+      "join_url": "",
+      "join_label": "",
+      "dial_in": ""
+    },
+    {
+      "date": "2027-09-22",
+      "title": "Proposed 2028 Budget Meeting",
+      "type": "open",
+      "note": "Hosted by RealManage on Zoom",
+      "join_url": "",
+      "join_label": "",
+      "dial_in": ""
+    },
+    {
+      "date": "2027-10-20",
+      "title": "October Meeting",
+      "type": "open",
+      "note": "Hosted by the HOA on Zoom",
+      "join_url": "",
+      "join_label": "",
+      "dial_in": ""
+    },
+    {
+      "date": "2027-11-17",
       "title": "No meeting in November",
       "type": "none",
       "note": "",
@@ -76,13 +103,13 @@
       "dial_in": ""
     },
     {
-      "date": "2026-12-02",
-      "title": "Budget Approval Meeting",
+      "date": "2027-12-08",
+      "title": "2028 Budget Approval Meeting",
       "type": "open",
-      "note": "Homeowners approve the final 2027 budget. Held on GoTo Meeting",
-      "join_url": "https://meet.goto.com/536741781",
-      "join_label": "Join on GoTo",
-      "dial_in": "Access code 536-741-781 · Dial in: +1 408 650 3123"
+      "note": "Hosted by RealManage on Zoom",
+      "join_url": "",
+      "join_label": "",
+      "dial_in": ""
     }
   ]
 }
